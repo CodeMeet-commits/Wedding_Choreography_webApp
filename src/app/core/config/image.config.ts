@@ -1,0 +1,48 @@
+export const WEDDING_IMAGES = {
+  hero: [
+    'images/wedding-1.jpg',
+    'images/wedding-2.jpg',
+    'images/wedding-3.jpg',
+    'images/wedding-4.jpg',
+    'images/wedding-5.jpg',
+    'images/wedding-6.jpg',
+  ],
+  intro: 'images/intro-wedding.jpg',
+  journey: [
+    'images/journey-1.jpg',
+    'images/journey-2.jpg',
+    'images/journey-3.jpg',
+    'images/journey-4.jpg',
+  ],
+  gallery: [
+    'images/gallery-1.jpg',
+    'images/gallery-2.jpg',
+    'images/gallery-3.jpg',
+    'images/gallery-4.jpg',
+    'images/gallery-5.jpg',
+    'images/gallery-6.jpg',
+    'images/gallery-7.jpg',
+    'images/gallery-8.jpg',
+  ],
+  videoPoster: 'images/video-poster.jpg',
+  testimonials: [
+    'images/testimonial-1.jpg',
+    'images/testimonial-2.jpg',
+    'images/testimonial-3.jpg',
+  ],
+  social: [
+    'images/social-1.jpg',
+    'images/social-2.jpg',
+    'images/social-3.jpg',
+    'images/social-4.jpg',
+    'images/social-5.jpg',
+    'images/social-6.jpg',
+  ],
+  bts: [
+    'images/bts-1.jpg',
+    'images/bts-2.jpg',
+    'images/bts-3.jpg',
+    'images/bts-4.jpg',
+  ],
+  fallback: 'images/wedding-1.jpg',
+};
