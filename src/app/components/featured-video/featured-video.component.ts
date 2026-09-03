@@ -406,7 +406,7 @@ export class FeaturedVideoComponent implements AfterViewInit, OnDestroy {
   @ViewChild('videoPlayer') videoPlayer!: ElementRef<HTMLVideoElement>;
 
   videoPoster = WEDDING_IMAGES.videoPoster;
-  videoSrc = 'images/sangeet_video.mp4';
+  videoSrc = 'https://ikgwhpfg3swxfb4e.private.blob.vercel-storage.com/MDA___MCC_on_Instagram___MIHIR___ANJALI_S_SHAANDAR_SANGEET_NIGHT_%E2%9D%A4%EF%B8%8F%E2%9C%A8%EF%B8%8F_@mihirmj77__@anjalibhanushali15___Video_by__SV_FILMS__@shah_vaibhav_00_____@sv_f(720p)_1%20(1).mp4?vercel-blob-delegation=eyJzdG9yZUlkIjoic3RvcmVfaWtnV2hwZmczU3d4ZkI0RSIsIm93bmVySWQiOiJ0ZWFtXzhhUEpXbldVRFNZbWZvMDZxZVJVQnEyZiIsInBhdGhuYW1lIjoiKiIsIm9wZXJhdGlvbnMiOlsiZ2V0IiwiaGVhZCJdLCJ2YWxpZFVudGlsIjoxNzg4NTE1NzQ2MDMwLCJpYXQiOjE3ODg0NzI1NDY4MTV9.ziCSj8V6HsdoUldANucQ-93xxmwJDFyQtV6xNCFe1O4&vercel-blob-signature=ewolkuhyTm9amuBKqXDt0KzAVxS1lrHXfGsPLoaGSrU';
 
   isVideoOpen = false;
   isPlaying = false;
