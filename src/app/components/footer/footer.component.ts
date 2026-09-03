@@ -11,7 +11,7 @@ import { CommonModule } from '@angular/common';
         <div class="footer__grid">
           <!-- Brand -->
           <div class="footer__brand">
-            <h3 class="footer__logo">NRITYA</h3>
+            <h3 class="footer__logo">SANGEET SUTRA</h3>
             <p class="footer__slogan">
               Dance Every Moment.<br>
               Treasure Every Memory.
@@ -28,7 +28,6 @@ import { CommonModule } from '@angular/common';
                 <li><a href="#services">Experience</a></li>
                 <li><a href="#weddings">Weddings</a></li>
                 <li><a href="#gallery">Gallery</a></li>
-                <li><a href="#contact">Contact</a></li>
               </ul>
             </nav>
           </div>
@@ -38,17 +37,17 @@ import { CommonModule } from '@angular/common';
             <h4 class="footer__heading">Follow</h4>
             <ul class="footer__links">
               <li>
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <a href="https://www.instagram.com/sangeetsutrabymanan?igsi=MWp5bjNkbHE5bjRpaA==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
                   Instagram
                 </a>
               </li>
               <li>
-                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                <a href="https://youtube.com/@manandanceacademy8406?si=o8WsOU_eYnr9es4n" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
                   YouTube
                 </a>
               </li>
               <li>
-                <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <a href=" https://wa.me/918306530004" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
                   WhatsApp
                 </a>
               </li>
@@ -60,21 +59,21 @@ import { CommonModule } from '@angular/common';
             <h4 class="footer__heading">Get in Touch</h4>
             <ul class="footer__links">
               <li>
-                <a href="tel:+919876543210" aria-label="Call us">+91 98765 43210</a>
+                <a href="tel:+918306530004" aria-label="Call us">+91 83065 30004</a>
               </li>
               <li>
-                <a href="mailto:hello&#64;nritya.in" aria-label="Email us">hello&#64;nritya.in</a>
+                <a href="mailto:silverstardanceacademy0@gmail.com" aria-label="Email us">silverstardanceacademy0&#64;gmail.com</a>
               </li>
-              <li>Mumbai, India</li>
+              <li>Ahmedabad, India</li>
             </ul>
           </div>
         </div>
 
         <!-- Bottom Bar -->
         <div class="footer__bottom">
-          <p>&copy; 2026 NRITYA. All Rights Reserved.</p>
+          <p>&copy; 2026 SANGEET SUTRA. All Rights Reserved.</p>
           <p class="footer__credit">
-            Crafted with love for every moment.
+            THREE SERVICES .
           </p>
         </div>
       </div>
@@ -172,4 +171,4 @@ import { CommonModule } from '@angular/common';
     }
   `],
 })
-export class FooterComponent {}
+export class FooterComponent { }

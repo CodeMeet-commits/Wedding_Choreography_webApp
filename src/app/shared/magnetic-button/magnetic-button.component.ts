@@ -1,4 +1,4 @@
-import { Component, ElementRef, Input, AfterViewInit, OnDestroy, ViewChild, NgZone } from '@angular/core';
+import { Component, ElementRef, Input, Output, EventEmitter, AfterViewInit, OnDestroy, ViewChild, NgZone } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { AnimationService } from '../../core/services/animation.service';
 
@@ -15,6 +15,7 @@ import { AnimationService } from '../../core/services/animation.service';
       (mouseenter)="onMouseEnter()"
       (mouseleave)="onMouseLeave()"
       (mousemove)="onMouseMove($event)"
+      (click)="onClick($event)"
     >
       <span class="magnetic-button__content" #contentEl>
         <ng-content></ng-content>
@@ -117,6 +118,7 @@ export class MagneticButtonComponent implements AfterViewInit, OnDestroy {
   @Input() variant: 'primary' | 'secondary' | 'champagne' | 'ivory' = 'primary';
   @Input() ariaLabel = '';
   @Input() strength = 0.3;
+  @Output() buttonClick = new EventEmitter<MouseEvent>();
 
   @ViewChild('buttonEl') buttonEl!: ElementRef<HTMLButtonElement>;
   @ViewChild('contentEl') contentEl!: ElementRef<HTMLSpanElement>;
@@ -145,6 +147,10 @@ export class MagneticButtonComponent implements AfterViewInit, OnDestroy {
 
   onMouseMove(event: MouseEvent): void {
     this.magneticHandlers?.onMouseMove(event);
+  }
+
+  onClick(event: MouseEvent): void {
+    this.buttonClick.emit(event);
   }
 
   ngOnDestroy(): void {

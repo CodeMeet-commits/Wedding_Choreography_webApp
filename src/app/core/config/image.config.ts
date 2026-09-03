@@ -24,7 +24,7 @@ export const WEDDING_IMAGES = {
     'images/gallery-7.jpg',
     'images/gallery-8.jpg',
   ],
-  videoPoster: 'images/video-poster.jpg',
+  videoPoster: 'images/Screenshot_20260904_014415_Instagram.jpg.jpeg',
   testimonials: [
     'images/testimonial-1.jpg',
     'images/testimonial-2.jpg',
